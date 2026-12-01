@@ -1,0 +1,50 @@
+{
+  "repo": "Dell-Inspiron-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell Inspiron",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Inspiron (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "inspiron"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/Inspiron/Inspiron 3647",
+      "slug": "dell-inspiron-3647-efi",
+      "title_en": "Dell Inspiron 3647",
+      "folder": "Dell-Inspiron-3647",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Inspiron/Inspiron 3670",
+      "slug": "dell-inspiron-3670-gt710-efi",
+      "title_en": "Dell Inspiron 3670",
+      "folder": "Dell-Inspiron-3670",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Inspiron/Inspiron 5680",
+      "slug": "dell-inspiron-5680-efi",
+      "title_en": "Dell Inspiron 5680",
+      "folder": "Dell-Inspiron-5680",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Dell/Inspiron/Inspiron 660_Vostro 270",
+      "slug": "dell-inspiron-660-vostro-270-efi",
+      "title_en": "Dell Inspiron 660 Vostro 270",
+      "folder": "Dell-Inspiron-660-Vostro-270",
+      "version": "1.0.8"
+    }
+  ]
+}
