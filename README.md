@@ -1,46 +1,37 @@
-# Dell Inspiron — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Dell Inspiron Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-4-green.svg)](https://ocboot.com)
+<h1 align="center">Dell Inspiron — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Dell Inspiron** (Desktop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Dell Inspiron</strong> (Desktop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Dell Inspiron 3647** | - | - | macOS | [Download 7z](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3647-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3647-efi/) |
-| **Dell Inspiron 3670** | - | - | macOS | [Download 7z](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3670-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3670-gt710-efi/) |
-| **Dell Inspiron 5680** | - | - | macOS | [Download 7z](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-5680-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-5680-efi/) |
-| **Dell Inspiron 660 Vostro 270** | - | - | macOS | [Download 7z](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-660-Vostro-270-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-660-vostro-270-efi/) |
+- **Dell Inspiron 3647** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3647-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3647-efi/)
+- **Dell Inspiron 3670** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3670-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3670-gt710-efi/)
+- **Dell Inspiron 5680** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-5680-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-5680-efi/)
+- **Dell Inspiron 660 Vostro 270** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-660-Vostro-270-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-660-vostro-270-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Dell Inspiron 3647
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Notes: GTX 705 dGPU is not supported; built-in Wi-Fi card is not supported. Catalina 10.15.7 and Big Sur 11.1 are theoretically compatible, not verified by testing.
+## Disclaimer
 
-Compatible models: Inspiron 3647 + Inspiron 3847
-
-### Dell Inspiron 5680
-
-Notes: GTX 1060 dGPU only supports macOS 10.13.6; it is recommended to use the iGPU for newer macOS versions. The iGPU will not work while the dGPU is installed, so you must physically remove the dGPU first. The iGPU is connected via DP cable; unknown whether this desktop has an HDMI port.
-
-### Dell Inspiron 660 Vostro 270
-
-Info: E3-1230 V2 has no iGPU and uses a GTX 650 dGPU; Broadcom wireless card supports both Wi-Fi and Bluetooth.
-
-Notes: Atheros AR9485 Wi-Fi and Bluetooth are both unsupported.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
