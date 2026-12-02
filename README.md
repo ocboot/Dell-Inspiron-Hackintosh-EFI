@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Dell Inspiron 3647** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3647-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3647-efi/)
-- **Dell Inspiron 3670** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3670-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3670-gt710-efi/)
-- **Dell Inspiron 5680** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-5680-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-5680-efi/)
-- **Dell Inspiron 660 Vostro 270** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-660-Vostro-270-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-660-vostro-270-efi/)
+- **Dell Inspiron 3647** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3647-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3647-hackintosh-efi/)
+- **Dell Inspiron 3670** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-3670-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-3670-gt710-hackintosh-efi/)
+- **Dell Inspiron 5680** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-5680-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-5680-hackintosh-efi/)
+- **Dell Inspiron 660 Vostro 270** — [EFI Download](https://github.com/ocboot/Dell-Inspiron-Hackintosh-EFI/releases/download/latest/Dell-Inspiron-660-Vostro-270-EFI.7z) · [Details](https://ocboot.com/dell-inspiron-660-vostro-270-hackintosh-efi/)
 
 ## Installation Guide
 
